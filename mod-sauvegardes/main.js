@@ -120,9 +120,15 @@ function menuDessine() {
     return sombres > 40 && bleus > 40;
   } catch (_) { return Date.now() - DEBUT > 12000; }
 }
+function fenetreJeuOuverte() {
+  try {
+    const f = sandkit.engine.state.session.windows || {};
+    return ["loader", "modsScreen", "options", "customMapsScreen"].some(nom => f[nom] && f[nom].open);
+  } catch (_) { return false; }
+}
 function boutonMenu() {
   const existant = document.getElementById("gs-colonne");
-  if (!sceneMenu()) { if (existant) existant.remove(); return; }
+  if (!sceneMenu() || fenetreJeuOuverte()) { if (existant) existant.remove(); return; }
   if (existant) return;
   if (!menuDessine() && Date.now() - DEBUT < 10000) return;
   let pos = { left: 25, top: 74.5, width: 17.7, height: 5.4 };
