@@ -24,4 +24,13 @@ Dans Sandustry, on ne peut supprimer les sauvegardes qu'une par une dans l'écra
 
 Dossier des sauvegardes (Windows) : `%APPDATA%\sandustry\saves`
 
-> Ce n'est pas un mod Workshop : l'API Sandkit ne donne pas accès aux sauvegardes et l'écran de chargement est dans le menu principal. C'est donc un petit outil à côté du jeu, à lancer jeu fermé.
+## Mod Workshop 1.0.0 (dossier `mod-sauvegardes/`)
+
+Depuis le 27 décembre 2026, il existe aussi un vrai mod intégré au jeu, **Save Manager - Delete Saves in Bulk** :
+
+- bouton « Supprimer des sauvegardes » dans le menu principal, déplaçable et redimensionnable, position mémorisée
+- sauvegardes regroupées par monde, cases à cocher, confirmation, suppression en lot
+- français, anglais et allemand
+- utilise la fonction de suppression du jeu lui-même, le cloud Steam suit
+
+Descriptions Workshop en trois langues dans `descriptions/`. L'image `preview.png` du paquet Workshop est à ajouter via le site GitHub.
