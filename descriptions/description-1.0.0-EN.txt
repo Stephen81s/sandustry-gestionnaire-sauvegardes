@@ -1,6 +1,6 @@
 [b]Save Manager - Delete Saves in Bulk[/b]
 
-Version: 1.0.0
+Version: 1.0.1
 
 The game only lets you delete saves one by one. This mod adds a "Delete saves" button to the main menu.
 

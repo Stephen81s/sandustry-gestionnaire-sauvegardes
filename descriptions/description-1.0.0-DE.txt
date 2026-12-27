@@ -1,6 +1,6 @@
 [b]Save Manager - Spielstände in Masse löschen[/b]
 
-Version: 1.0.0
+Version: 1.0.1
 
 Das Spiel erlaubt nur das Löschen einzelner Spielstände. Dieser Mod fügt einen Knopf "Spielstände löschen" im Hauptmenü hinzu.
 
