@@ -1,0 +1,32 @@
+SANDUSTRY - GESTIONNAIRE DE SAUVEGARDES (par LCDStef)
+=====================================================
+
+A quoi ca sert
+--------------
+Dans le jeu, on ne peut supprimer les sauvegardes qu'une par une.
+Cet outil permet de cocher et supprimer en une fois :
+  - une sauvegarde
+  - plusieurs sauvegardes
+  - un monde entier
+  - plusieurs mondes
+
+Comment l'utiliser
+------------------
+1. Fermez Sandustry completement, et attendez la fin de la
+   synchronisation Steam Cloud.
+2. Double-cliquez "Lancer-Sandustry-Sauvegardes.bat".
+3. Cochez ce que vous voulez supprimer, puis cliquez
+   "Supprimer la selection" et confirmez.
+
+Securites
+---------
+- Une copie de secours est faite automatiquement avant chaque
+  suppression, dans un dossier "saves-supprimees-<date>" a cote
+  du dossier saves (%APPDATA%\sandustry\).
+- Pour tout remettre : jeu ferme, recopiez les fichiers de la
+  copie de secours dans le dossier saves.
+- L'outil previent si Sandustry semble ouvert.
+- Aucune installation, aucun envoi de donnees, code lisible
+  dans Sandustry-Sauvegardes.ps1.
+
+Dossier des sauvegardes (Windows) : %APPDATA%\sandustry\saves
