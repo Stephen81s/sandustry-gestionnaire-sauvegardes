@@ -1,14 +1,14 @@
 [b]Gestionnaire de sauvegardes - Supprimer en lot[/b]
 
-Version: 1.0.1
+Version: 1.1.0
 
-Le jeu ne permet de supprimer les sauvegardes qu'une par une. Ce mod ajoute un bouton "Supprimer des sauvegardes" dans le menu principal.
+Le jeu ne permet de supprimer les sauvegardes qu'une par une. Ce mod ajoute un bouton "Supprimer des sauvegardes" dans la fenêtre « Charger une partie ».
 
 - Cochez une sauvegarde, plusieurs, un monde entier ou plusieurs mondes
 - Supprimez tout en une fois, avec confirmation qui liste les sauvegardes
 - Sauvegardes regroupées par monde, avec date et temps de jeu
-- Bouton déplaçable et redimensionnable : glissez-le, tirez son coin doré, double-clic pour le remettre en place, position mémorisée
-- Français, anglais et allemand selon la langue du jeu
+- Bouton disquette dans la fenêtre de chargement, ouverture automatique dans l'onglet Chargement
+- 23 langues, selon la langue du jeu
 - Utilise la fonction de suppression du jeu lui-même, le cloud Steam suit
 
 Attention : la suppression est définitive. Relisez la confirmation avant de valider.

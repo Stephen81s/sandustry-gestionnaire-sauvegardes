@@ -1,14 +1,14 @@
 [b]Save Manager - Delete Saves in Bulk[/b]
 
-Version: 1.0.1
+Version: 1.1.0
 
-The game only lets you delete saves one by one. This mod adds a "Delete saves" button to the main menu.
+The game only lets you delete saves one by one. This mod adds a "Delete saves" button to the Load Game window.
 
 - Tick one save, several, a whole world or several worlds
 - Delete them all at once, with a confirmation listing the saves
 - Saves grouped by world, with date and play time
-- Movable and resizable button: drag it, pull its golden corner, double-click to reset it, position remembered
-- French, English and German following the game language
+- Floppy button in the Load Game window, opens automatically in the Load tab
+- 23 languages, following the game language
 - Uses the game's own delete function, Steam Cloud follows
 
 Warning: deletion is permanent. Read the confirmation before validating.

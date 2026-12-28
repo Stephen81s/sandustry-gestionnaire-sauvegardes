@@ -1,10 +1,10 @@
 {
   "apiVersion": 1,
   "author": "LCDStef",
-  "description": "Delete saves in bulk from the main menu: one, several, a whole world, several worlds. Movable and resizable button. FR/EN/DE. By LCDStef.",
+  "description": "Delete saves in bulk from the main menu: one, several, a whole world, several worlds. Button in the Load Game window. 23 languages. By LCDStef.",
   "entry": "main.js",
   "id": "gestionnaire-sauvegardes-lcdstef",
   "manifestVersion": 1,
   "name": "Save Manager - Delete Saves in Bulk",
-  "version": "1.0.1"
+  "version": "1.1.0"
 }

@@ -1,14 +1,14 @@
 [b]Save Manager - Spielstände in Masse löschen[/b]
 
-Version: 1.0.1
+Version: 1.1.0
 
-Das Spiel erlaubt nur das Löschen einzelner Spielstände. Dieser Mod fügt einen Knopf "Spielstände löschen" im Hauptmenü hinzu.
+Das Spiel erlaubt nur das Löschen einzelner Spielstände. Dieser Mod fügt einen Knopf "Spielstände löschen" im Fenster "Spiel laden" hinzu.
 
 - Einen Spielstand, mehrere, eine ganze Welt oder mehrere Welten ankreuzen
 - Alles auf einmal löschen, mit Bestätigung, die die Spielstände auflistet
 - Spielstände nach Welt gruppiert, mit Datum und Spielzeit
-- Verschiebbarer und größenveränderbarer Knopf: ziehen, goldene Ecke ziehen, Doppelklick zum Zurücksetzen, Position wird gemerkt
-- Französisch, Englisch und Deutsch je nach Spielsprache
+- Disketten-Knopf im Ladefenster, öffnet automatisch im Lade-Reiter
+- 23 Sprachen, je nach Spielsprache
 - Nutzt die eigene Löschfunktion des Spiels, Steam Cloud folgt
 
 Achtung: Das Löschen ist endgültig. Bestätigung vor dem Validieren lesen.
